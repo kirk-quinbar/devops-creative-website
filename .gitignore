@@ -9,6 +9,7 @@ dist-ssr/
 .firebase/
 firebase-debug.log
 firebase-debug.*.log
+src/firebase.ts
 
 # Environment
 .env
