@@ -158,35 +158,37 @@ export function App() {
         <section className="hero-section">
           <div className="hero-glow" aria-hidden="true" />
           <div className="container hero-grid">
-            <div>
-              <span className="m3-eyebrow-pill">
-                <span className="material-symbols-outlined" style={{ fontSize: 18 }}>
-                  bolt
-                </span>
-                Performance Marketing + Modern Web Engineering
-              </span>
-
-              <h1 className="hero-title">
-                Turn Clicks Into Customers With{' '}
-                <span className="gradient-text">Data &amp; Creative</span>
-              </h1>
-
-              <p className="hero-subtitle">
-                DevOps Creative helps ambitious brands scale with high-ROI Facebook &amp;
-                Google Ads, bullet-proof Google Analytics (GA4) tracking, and fast,
-                conversion-focused websites.
-              </p>
-
-              <div className="hero-cta-row">
-                <a href="#contact" className="m3-btn m3-btn-filled">
-                  <span>Start Your Project</span>
-                  <span className="material-symbols-outlined" style={{ fontSize: 20 }}>
-                    arrow_forward
+            <div className="hero-content">
+              <div>
+                <span className="m3-eyebrow-pill">
+                  <span className="material-symbols-outlined" style={{ fontSize: 18 }}>
+                    bolt
                   </span>
-                </a>
-                <a href="#services" className="m3-btn m3-btn-tonal">
-                  <span>Explore Services</span>
-                </a>
+                  Performance Marketing + Modern Web Engineering
+                </span>
+
+                <h1 className="hero-title">
+                  Turn Clicks Into Customers With{' '}
+                  <span className="gradient-text">Data &amp; Creative</span>
+                </h1>
+
+                <p className="hero-subtitle">
+                  DevOps Creative helps ambitious brands scale with high-ROI Facebook &amp;
+                  Google Ads, bullet-proof Google Analytics (GA4) tracking, and fast,
+                  conversion-focused websites.
+                </p>
+
+                <div className="hero-cta-row">
+                  <a href="#contact" className="m3-btn m3-btn-filled">
+                    <span>Start Your Project</span>
+                    <span className="material-symbols-outlined" style={{ fontSize: 20 }}>
+                      arrow_forward
+                    </span>
+                  </a>
+                  <a href="#services" className="m3-btn m3-btn-tonal">
+                    <span>Explore Services</span>
+                  </a>
+                </div>
               </div>
 
               <div className="hero-metrics">
@@ -199,8 +201,8 @@ export function App() {
                   <div className="metric-label">Verified Conversion Tracking</div>
                 </div>
                 <div className="metric-tile">
-                  <div className="metric-value">99+ Speed</div>
-                  <div className="metric-label">React + Firebase Edge Hosting</div>
+                  <div className="metric-value">React + CDN</div>
+                  <div className="metric-label">Fast, Reliable Web Experiences</div>
                 </div>
               </div>
             </div>
@@ -344,12 +346,13 @@ export function App() {
             <div className="services-grid">
               <div className="m3-card">
                 <div className="service-icon-badge badge-primary">
-                  <span className="material-symbols-outlined">speed</span>
+                  <span className="material-symbols-outlined">ads_click</span>
                 </div>
-                <h3 className="service-title">Speed That Lowers Ad Costs</h3>
+                <h3 className="service-title">Well-Crafted Ads That Convert</h3>
                 <p className="service-desc">
-                  Fast React pages hosted on Firebase&apos;s global CDN improve Quality
-                  Score and conversion rates, making every ad click go further.
+                  Thoughtfully structured Facebook and Google Ads pair sharp creative with
+                  high-intent targeting—turning wasted impressions into qualified leads and
+                  measurable conversions.
                 </p>
               </div>
               <div className="m3-card">
@@ -366,10 +369,11 @@ export function App() {
                 <div className="service-icon-badge badge-tertiary">
                   <span className="material-symbols-outlined">palette</span>
                 </div>
-                <h3 className="service-title">Modern Material 3 Craft</h3>
+                <h3 className="service-title">Fast React + Material 3 Websites</h3>
                 <p className="service-desc">
-                  Clean typography, accessible contrast, and tactile UI components give
-                  your brand instant credibility on desktop and mobile.
+                  Combining the speed of React with modern Material 3 design, accessible
+                  contrast, and crisp typography gives your brand instant credibility on
+                  desktop and mobile.
                 </p>
               </div>
             </div>
@@ -387,40 +391,13 @@ export function App() {
                 Let&apos;s Talk Growth
               </span>
               <h2 className="section-title">
-                Ready to Scale on <span className="gradient-text">devopscreative.com</span>?
+                Ready to scale with <span className="gradient-text">DevOps Creative</span>?
               </h2>
               <p className="section-desc">
                 Tell us what you&apos;re working on. Whether you need a brand-new React
                 website, a clean GA4 setup, or profitable Facebook &amp; Google Ads,
                 we&apos;ll send back a tailored action plan.
               </p>
-
-              <div className="hero-metrics" style={{ gridTemplateColumns: '1fr', marginTop: 28 }}>
-                <div className="metric-tile" style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
-                  <span
-                    className="material-symbols-outlined"
-                    style={{ color: 'var(--md-sys-color-primary)', fontSize: 28 }}
-                  >
-                    language
-                  </span>
-                  <div>
-                    <div style={{ fontWeight: 700 }}>devopscreative.com</div>
-                    <div className="metric-label">Global Digital Marketing &amp; Web Studio</div>
-                  </div>
-                </div>
-                <div className="metric-tile" style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
-                  <span
-                    className="material-symbols-outlined"
-                    style={{ color: 'var(--md-sys-color-secondary)', fontSize: 28 }}
-                  >
-                    schedule
-                  </span>
-                  <div>
-                    <div style={{ fontWeight: 700 }}>Fast Response</div>
-                    <div className="metric-label">Actionable audit &amp; reply within 1 business day</div>
-                  </div>
-                </div>
-              </div>
             </div>
 
             <form className="contact-card" onSubmit={handleSubmit} noValidate>

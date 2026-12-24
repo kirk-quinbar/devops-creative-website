@@ -35,7 +35,6 @@ export const SERVICES: ServiceItem[] = [
       'Google Analytics 4 (GA4) & Google Tag Manager setup',
       'Custom conversion events, forms & e-commerce tracking',
       'Meta Pixel & Conversions API (CAPI) deduplication',
-      'Executive Looker Studio dashboards for real-time clarity',
     ],
     chipLabel: 'Google Analytics (GA4)',
   },
@@ -75,6 +74,6 @@ export const PROCESS_STEPS = [
   {
     step: '04 / SCALE',
     title: 'Optimize & Compound',
-    desc: 'Continuous A/B testing, weekly reporting, and data-backed budget allocation to lower CPA and grow revenue.',
+    desc: 'Continuous A/B testing, periodic reporting, and data-backed budget allocation to lower CPA and grow revenue.',
   },
 ];

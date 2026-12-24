@@ -281,7 +281,14 @@ textarea {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   gap: 48px;
-  align-items: center;
+  align-items: stretch;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
 }
 
 .hero-title {
@@ -313,14 +320,13 @@ textarea {
 }
 
 .hero-metrics {
-  margin-top: 40px;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 
 .metric-tile {
-  padding: 16px;
+  padding: 10px 14px;
   border-radius: var(--md-sys-shape-corner-large);
   background-color: var(--md-sys-color-surface-container-low);
   border: 1px solid var(--md-sys-color-outline-variant);
@@ -328,14 +334,14 @@ textarea {
 
 .metric-value {
   font-family: var(--md-sys-typescale-display-font);
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   font-weight: 700;
   color: var(--md-sys-color-primary);
 }
 
 .metric-label {
-  margin-top: 4px;
-  font-size: 0.8rem;
+  margin-top: 2px;
+  font-size: 0.78rem;
   color: var(--md-sys-color-on-surface-variant);
 }
 
